@@ -4,8 +4,10 @@
 The Supply Chain Delivery Performance Dashboard gives a single, interactive view of on-time delivery, delays, lead time, supplier reliability and perfect-order performance. It is built in Power BI with a star-schema data model, DAX measures and slicers, and is based on 12,000 order lines from January 2023 to December 2024, covering 32 suppliers across 7 countries and 92 products in 5 categories.
 
 
+
 ## 🧩 Dashboard Components
 <table width="100%"> <tr> <th align="left" width="35%">Component</th> <th align="left" width="65%">Description</th> </tr> <tr><td><b>📊 KPI Cards</b></td><td>Total Orders, On-Time %, Delayed Orders %, Avg Lead Time (Days), Avg Reliability Score, Perfect Order %</td></tr> <tr><td><b>🍩 Orders by Category</b></td><td>Share of order volume across the five product categories</td></tr> <tr><td><b>🚚 Delivery Status by Supplier Tier</b></td><td>On-Time, Slightly Delayed and Delayed orders split by supplier tier A, B and C</td></tr> <tr><td><b>🗺️ Delayed Orders % by Supplier Country</b></td><td>Map showing which supplier countries have the highest share of delayed orders</td></tr> <tr><td><b>📶 Avg Delay Days by Supplier</b></td><td>Ranks suppliers by average delay in days</td></tr> <tr><td><b>📈 Avg Delay Days by Month</b></td><td>Monthly trend of average delay, by year</td></tr> <tr><td><b>🎛️ Slicers</b></td><td>Year, Supplier Tier, Supplier Country, Sub-Category, Ship Mode</td></tr> </table>
+
 
 
 ## 📊 KPI Cards
@@ -17,6 +19,7 @@ The Supply Chain Delivery Performance Dashboard gives a single, interactive view
 | 5,972 orders in 2023 and 6,028 in 2024 | Only two in three orders arrive on time | Another 18.7% are slightly delayed | About 4.9 days processing and 6.5 days transit | Tier A about 95, Tier B about 85, Tier C about 73 | A stricter measure of service quality |
 
 
+
 ## 📈 Charts
 
 1. **Orders by Category (Donut):** shows the share of orders by product category. Electronics leads with 28.3%, followed by Apparel (25.6%), Home & Kitchen (23.9%), Food & Beverage (13.4%) and Healthcare (8.9%).
@@ -24,6 +27,7 @@ The Supply Chain Delivery Performance Dashboard gives a single, interactive view
 3. **Delayed Orders % by Supplier Country (Map):** shows where delayed orders come from, so sourcing countries can be compared at a glance.
 4. **Avg Delay Days by Supplier (Bar):** ranks all suppliers by average delay and highlights the best and worst performers.
 5. **Avg Delay Days by Month (Line):** tracks the average delay month by month and year by year, which helps spot seasonal patterns.
+
 
 
 ## 🎛️ Interactive Slicers
@@ -37,6 +41,7 @@ The Supply Chain Delivery Performance Dashboard gives a single, interactive view
 | **Ship Mode**       | Compare Air, Road, Rail, Sea and Same-day |
 
 Selecting a slicer updates the connected KPIs and charts at once.
+
 
 
 ## 🗂️ Data Model
@@ -59,6 +64,7 @@ The model is a **star schema** with one fact table, two dimension tables and a d
 | Fact_Orders[Order_Date] | Date[Date] |
 
 
+
 ## 🧮 DAX Measures
 
 | Measure | Purpose | DAX |
@@ -72,6 +78,7 @@ The model is a **star schema** with one fact table, two dimension tables and a d
 | **Avg Delay Days** | Average delay per order | `AVERAGE(Fact_Orders[Delay_Days])` |
 
 
+
 ## 🎯 Purpose
 
 The dashboard helps managers answer three questions:
@@ -79,6 +86,7 @@ The dashboard helps managers answer three questions:
 - **How are we performing?** On-time %, lead time and perfect order %.
 - **Where are we falling short?** Late deliveries, at 34% of orders (15.3% delayed and 18.7% slightly delayed).
 - **Where should we act?** The slicers and charts show which suppliers, countries, tiers and ship modes drive the delays.
+  
 
 
 ## 🔍 Key Insights
@@ -90,6 +98,7 @@ The dashboard helps managers answer three questions:
 - **Bangladesh** has the highest share of delayed orders (**19.0%**), followed by China (16.1%). **India** has the lowest (13.6%).
 - Average delay by supplier ranges from about **0.9 days** for the best suppliers to **2.2 days** for the worst, Sigma Industries.
 - Average lead time is **11.4 days**, so cutting the 4.9-day processing time would shorten delivery noticeably.
+  
 
 
 ## ✅ Recommendations
@@ -98,6 +107,7 @@ The dashboard helps managers answer three questions:
 2. Move volume from Tier C to Tier A suppliers, or put Tier C suppliers on improvement plans.
 3. Work with the slowest suppliers and the highest-delay countries to cut delays.
 4. Reduce processing time, since it is a large part of total lead time.
+   
 
 
 ## 🛠️ Tools Used
