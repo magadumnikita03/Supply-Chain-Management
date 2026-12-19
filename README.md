@@ -1,4 +1,4 @@
-# Supply-Chain-Analytics-Project
+# Supply-Chain-Management-Project
 
 ## 📋 Project Overview
 
@@ -15,6 +15,12 @@ Microsoft Excel | MySQL | Microsoft Power BI | Tableau Desktop
 | 💰 Total Revenue | 📈 Gross Margin | 🚚 On-Time Delivery | 📦 Fill Rate | 🎯 Perfect Order | 🔄 Inventory Turnover |
 | :---: | :---: | :---: | :---: | :---: | :---: |
 | **$193.99M** | **36.2%** | **66.0%** | **96.9%** | **55.9%** | **2.22** |
+1. Total Revenue: total sales value across all orders, about $93.1M in 2023 and $100.9M in 2024.
+2. Gross Margin: profit left after cost of goods sold. It is steady across all product categories.
+3. On-Time Delivery: the share of orders delivered by the promised date. About 34% arrive late.
+4. Fill Rate: the share of ordered units that were shipped. It is strong, so late deliveries are about speed, not stock.
+5. Perfect Order: orders that are both on time and fully filled. This is a stricter measure of service quality.
+6. Inventory Turnover: how often stock is used up. A low value points to overstock.
 
 ## 📊 Project Dashboards
 
@@ -77,7 +83,7 @@ SQL | Excel | Data Analysis | Power BI | Tableau | Data Visualization | KPI Repo
 ## 🖼️ Dashboard Previews
 
 ### 1. Excel – Supply Chain Performance Dashboard
-![Excel Dashboard](images/excel_dashboard.png)
+![Excel Dashboard]()
 
 ### 2. Power BI – Supply Chain Delivery Performance
 ![Power BI Dashboard](images/powerbi_dashboard.png)
