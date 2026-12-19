@@ -40,7 +40,7 @@ Microsoft Excel | MySQL | Microsoft Power BI | Tableau Desktop
 - Delay analysis by supplier, supplier tier and country
 - Orders by product category
 
-👉 [View the Power BI project](Power-bi/)
+👉 [View the Power BI project](Power_bi/)
 
 ### 3. Tableau – Order & Delivery Performance
 - Average delay days and order cycle time
