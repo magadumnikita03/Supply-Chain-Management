@@ -86,28 +86,7 @@ All 16 queries are in `supply_chain_analysis.sql`.
 
 ## 📊 Sample Results
 <table width="100%"> <tr> <th align="left" width="50%">💰 Q1 - Revenue, Cost and Profit</th> <th align="left" width="50%">🗂️ Q2 - Revenue and Margin by Category</th> </tr> <tr> <td valign="top">• Revenue: <b>$193.99M</b><br>• COGS: <b>$123.83M</b><br>• Gross profit: <b>$70.16M</b><br>• Margin: <b>36.2%</b></td> <td valign="top">• Electronics leads with <b>$152.7M</b> (78.7%)<br>• Highest margin: Healthcare <b>39.2%</b><br>• Lowest margin: Food &amp; Beverage <b>35.1%</b></td> </tr> <tr> <th align="left" width="50%">🏆 Q3 - Top 10 Products</th> <th align="left" width="50%">🌍 Q4 - Revenue by Region</th> </tr> <tr> <td valign="top">• #1 Gaming Laptop Deluxe: <b>$40.3M</b><br>• #2 Business Laptop Basic: <b>$32.5M</b><br>• 8 of the top 10 are Electronics</td> <td valign="top">• Asia: <b>$76.3M</b> (about 39%)<br>• Europe: <b>$42.3M</b><br>• North America: <b>$41.2M</b></td> </tr> <tr> <th align="left" width="50%">👤 Q5 - Top 5 Customers</th> <th align="left" width="50%">📅 Q6 - Monthly Revenue Trend</th> </tr> <tr> <td valign="top">• #1 CUST00576 (Mexico): <b>$3.52M</b><br>• All five are <b>Wholesale</b> customers<br>• Two are from Argentina</td> <td valign="top">• Peak: May 2024 at <b>$10.9M</b><br>• Low: Sep 2023 at <b>$4.5M</b><br>• Growth swings from <b>-55.1%</b> to <b>+129.6%</b></td> </tr> <tr> <th align="left" width="50%">✅ Q7 - On-Time Delivery %</th> <th align="left" width="50%">🚚 Q8 - Ship Mode Performance</th> </tr> <tr> <td valign="top">• On-time delivery: <b>66.0%</b><br>• About <b>34%</b> of orders arrive late</td> <td valign="top">• Same-day: <b>12.5%</b> on time (3.92 days late)<br>• Sea: <b>83.2%</b> on time<br>• Road: <b>81.8%</b> on time</td> </tr> <tr> <th align="left" width="50%">🚛 Q9 - Carrier Performance</th> <th align="left" width="50%">🏭 Q10 - Warehouse Delays</th> </tr> <tr> <td valign="top">• Worst: Local Courier <b>9.8%</b> on time at $299.97 per order<br>• Best: MSC <b>85.3%</b> on time at $49.68 per order<br>• Same-day carriers are the least reliable and the most expensive</td> <td valign="top">• Highest: São Paulo <b>18.4%</b> delayed<br>• Then Shanghai <b>17.6%</b> and Los Angeles <b>16.9%</b><br>• Lowest: Rotterdam <b>13.2%</b></td> </tr> <tr> <th align="left" width="50%">📋 Q11 - Supplier Scorecard</th> <th align="left" width="50%">🥇 Q12 - Supplier Tier Effect</th> </tr> <tr> <td valign="top">• Worst: Titan Corp <b>53.7%</b> on time (Tier A)<br>• Then Sigma Industries <b>56.9%</b> (Tier C)<br>• Best: Kinetic Partners <b>76.5%</b></td> <td valign="top">• Tier A: <b>70.0%</b> on time (1.12 days delay)<br>• Tier B: <b>65.6%</b> on time<br>• Tier C: <b>59.6%</b> on time (2.03 days delay)</td> </tr> <tr> <th align="left" width="50%">🔢 Q13 - Supplier Rank by Country</th> <th align="left" width="50%">📦 Q14 - Fill Rate by Category</th> </tr> <tr> <td valign="top">• Most reliable supplier ranked in all 7 countries<br>• Germany: Horizon Group <b>97.8</b><br>• India: Summit Partners <b>97.2</b></td> <td valign="top">• Range: <b>96.3% to 97.3%</b><br>• Highest: Home &amp; Kitchen <b>97.3%</b><br>• Lowest: Healthcare <b>96.3%</b></td> </tr> <tr> <th align="left" width="50%">🏬 Q15 - Warehouse Days of Supply</th> <th align="left" width="50%">⭐ Q16 - Top 3 Products per Category</th> </tr> <tr> <td valign="top">• Highest: Toronto <b>349.5 days</b><br>• Lowest: Dubai <b>256.9 days</b><br>• Every warehouse is above 250 days, which points to overstock</td> <td valign="top">• Electronics: <b>Gaming Laptop Deluxe</b><br>• Home &amp; Kitchen: <b>Office Chair Lite</b><br>• Apparel: <b>Running Shoes Pro</b></td> </tr> </table>
-📋 Detailed Results
-Click to see the full result tables for all 16 queries
 
-
-
-#	Query	Key result
-Q1	Revenue, cost, profit, margin	$193.99M revenue, $70.16M gross profit, 36.2% margin
-Q2	Category revenue and margin	Electronics $152.7M (about 79%), margins between 35.1% and 39.2%
-Q3	Top 10 products	Gaming Laptop Deluxe leads with $40.3M. Eight of the top 10 are Electronics
-Q4	Revenue by region	Asia $76.3M, then Europe $42.3M and North America $41.2M
-Q5	Top 5 customers	All Wholesale, led by CUST00576 (Mexico) with $3.52M
-Q6	Monthly trend and growth	Peak May 2024 ($10.9M), low Sep 2023 ($4.5M), swings from -55.1% to +129.6%
-Q7	On-time delivery %	66.0%
-Q8	Ship mode delays	Same-day 12.5% on time, Sea 83.2% and Road 81.8% best
-Q9	Carrier performance	Local Courier 9.8% and Dunzo Express 15.2% worst. MSC 85.3% best
-Q10	Warehouse delays	São Paulo 18.4% worst, Rotterdam 13.2% best
-Q11	Supplier scorecard	Titan Corp worst at 53.7% on time, Kinetic Partners best at 76.5%
-Q12	Supplier tier effect	Tier A 70.0%, Tier B 65.6%, Tier C 59.6% on time
-Q13	Rank within country	Top suppliers: Horizon Group (Germany, 97.8) and Summit Partners (India, 97.2)
-Q14	Fill rate by category	96.3% to 97.3% in every category
-Q15	Days of supply	257 days (Dubai) to 350 days (Toronto), so overstock everywhere
-Q16	Top 3 per category	Electronics: Gaming Laptop Deluxe, Business Laptop Basic, Gaming Laptop Max
 
 
 ## 🔍 Key Insights
@@ -134,6 +113,18 @@ Q16	Top 3 per category	Electronics: Gaming Laptop Deluxe, Business Laptop Basic,
 3. Investigate the high delay rates at São Paulo, Shanghai and Los Angeles warehouses.
 4. Reduce stock levels where days of supply is highest, to free up cash.
 5. Reduce dependence on a few laptop products and on Electronics by growing other categories.
+
+## 🎯 Purpose
+
+The purpose of this project is to use SQL to turn raw supply chain data into clear business answers. It helps managers and analysts to:
+1. Measure financial performance: track revenue, cost, gross profit and margin, and see which categories, products, regions and customers earn the most.
+2. Monitor delivery performance: find the on-time delivery rate, and compare ship modes and carriers on delays and cost.
+3. Find where delays happen: show which warehouses have the most delayed orders.
+4. Evaluate suppliers: score suppliers on on-time delivery, and check whether supplier tier (A, B, C) affects delivery results.
+5. Check fulfilment quality: measure how much of each order is actually shipped (fill rate) by category.
+6. Control inventory: spot warehouses that hold too much stock, using days of supply.
+7. Support decisions: give clear results for choosing carriers, suppliers and stock levels.
+8. Show SQL skills: use joins, CTEs, window functions (LAG, RANK, ROW_NUMBER), conditional aggregation and subqueries on a star-schema database.
 
 
 ## 🚀 How to Run
