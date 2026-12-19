@@ -47,7 +47,7 @@ The dashboard helps managers answer three questions:
 - **How are we performing?** Revenue, margin and fill rate.
 - **Where are we falling short?** Late deliveries, at 34% of orders.
 - **Where should we act?** The slicers show which ship modes, products and periods drive the problems.
-- 
+  
 
 ## Key Insights
 
