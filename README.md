@@ -4,8 +4,9 @@
 
 The Supply Chain Performance Dashboard gives a single, interactive view of revenue, profitability, delivery performance, order fulfilment and inventory efficiency. It is built in Microsoft Excel with PivotTables, PivotCharts and slicers, and is based on 12,000 order lines from January 2023 to December 2024.
 
-🧩 Dashboard Components
+## 🧩 Dashboard Components
 <table width="100%"> <tr> <th align="left" width="35%">Component</th> <th align="left" width="65%">Description</th> </tr> <tr><td><b>📊 KPI Cards</b></td><td>Total Revenue, Gross Margin, On-Time Delivery %, Fill Rate %, Inventory Turnover</td></tr> <tr><td><b>📅 Monthly Revenue</b></td><td>Revenue trend over time</td></tr> <tr><td><b>📈 Gross Margin %</b></td><td>Margin trend over time</td></tr> <tr><td><b>🚚 Delivery Status</b></td><td>Split of On-Time, Slightly Delayed and Delayed orders</td></tr> <tr><td><b>📦 Fill Rate %</b></td><td>Fulfilment performance</td></tr> <tr><td><b>🏭 Warehouses by Units Shipped %</b></td><td>Share of volume by warehouse</td></tr> <tr><td><b>🎛️ Slicers</b></td><td>Delivery Status, Ship Mode, Product ID, Order Date</td></tr> </table>
+
 
 ## 📊 KPI Cards
 
