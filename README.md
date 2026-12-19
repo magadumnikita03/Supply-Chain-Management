@@ -1,7 +1,6 @@
 # Supply-Chain-Management - Excel
 
-## Project Overview
-
+## 📋 Project Overview
 The Supply Chain Performance Dashboard gives a single, interactive view of revenue, profitability, delivery performance, order fulfilment and inventory efficiency. It is built in Microsoft Excel with PivotTables, PivotCharts and slicers, and is based on 12,000 order lines from January 2023 to December 2024.
 
 
@@ -40,7 +39,7 @@ The Supply Chain Performance Dashboard gives a single, interactive view of reven
 Selecting a slicer updates the connected KPIs and charts at once.
 
 
-## Purpose
+## 🎯 Purpose
 
 The dashboard helps managers answer three questions:
 
@@ -49,7 +48,7 @@ The dashboard helps managers answer three questions:
 - **Where should we act?** The slicers show which ship modes, products and periods drive the problems.
   
 
-## Key Insights
+## 🔍 Key Insights
 
 - Revenue grew about **8.5%** from 2023 to 2024.
 - Gross margin is healthy at **36.2%**, giving room to absorb logistics costs.
@@ -58,7 +57,7 @@ The dashboard helps managers answer three questions:
 - Inventory turnover of **2.2** suggests room to tighten stock levels, especially for slow-moving items.
   
 
-## Tools Used
+## 🛠️ Tools Used
 
 Microsoft Excel
 
