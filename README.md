@@ -49,13 +49,8 @@ The dashboard helps managers answer three questions:
 
 ## Tools Used
 
-- **Microsoft Excel:** PivotTables, PivotCharts, Slicers and Formulas
-
----
-
-**GitHub "About" box:**\
-Interactive Excel dashboard tracking revenue, gross margin, on-time delivery, fill rate and inventory turnover across 12,000 supply chain orders, with slicers for ship mode, product, delivery status and date.
+Microsoft Excel
 
 
 
-**To put this on GitHub:** select everything above and copy it. Open your repo, click `README.md`, click the **pencil icon**, paste it, then click **Commit changes**. Pasted from this chat, the tables may not keep their formatting. If they look wrong in the **Preview** tab, tell me and I'll give you a version that pastes cleanly.      give me for this
+
