@@ -31,17 +31,6 @@ The Supply Chain Performance Dashboard gives a single, interactive view of reven
 
 Selecting a slicer updates the connected KPIs and charts at once.
 
-Dashboard components
-
-Component	Description
-KPI cards	Total Revenue, Gross Margin, On-Time Delivery %, Fill Rate %, Inventory Turnover
-Monthly Revenue	Revenue trend over time
-Gross Margin %	Margin trend over time
-Delivery Status	Split of On-Time, Slightly Delayed and Delayed orders
-Fill Rate %	Fulfilment performance
-Warehouses by Units Shipped %	Share of volume by warehouse
-Slicers	Delivery Status, Ship Mode, Product ID, Order Date
-
 ## Purpose
 
 The dashboard helps managers answer three questions:
