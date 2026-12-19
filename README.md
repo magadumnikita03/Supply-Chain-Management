@@ -83,7 +83,7 @@ SQL | Excel | Data Analysis | Power BI | Tableau | Data Visualization | KPI Repo
 ## 🖼️ Dashboard Previews
 
 ### 1. Excel – Supply Chain Performance Dashboard
-![Excel Dashboard]()
+![Excel Dashboard](Excel/Excel_Dashboard_Screenshot.png)
 
 ### 2. Power BI – Supply Chain Delivery Performance
 ![Power BI Dashboard](images/powerbi_dashboard.png)
