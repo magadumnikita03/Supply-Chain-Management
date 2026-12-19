@@ -19,16 +19,16 @@ The Supply Chain Performance Dashboard gives a single, interactive view of reven
 | Grew about 8.5% from 2023 to 2024   | Healthy margin gives room to absorb logistics costs | About 34% of orders are late, the biggest improvement opportunity | Issues are about speed, not stock availability | Room to tighten stock levels, especially slow-moving items |
 
 
-## Charts
+## 📈 Charts
 
 1. **Monthly Revenue:** shows the sales trend over time and helps spot growth and seasonality.
 2. **Gross Margin %:** tracks profitability over time.
 3. **Delivery Status:** splits orders into On-Time, Slightly Delayed and Delayed, which shows the size of the delivery problem.
 4. **Fill Rate %:** shows how well customer orders are fulfilled.
 5. **Warehouses by Units Shipped %:** shows how shipping volume is distributed across warehouses.
-6. 
+ 
 
-## Interactive Slicers
+## 🎛️ Interactive Slicers
 
 | Slicer              | Use                                       |
 | ------------------- | ----------------------------------------- |
